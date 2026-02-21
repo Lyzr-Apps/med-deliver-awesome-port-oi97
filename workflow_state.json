@@ -1,0 +1,15 @@
+{
+  "agents": [
+    {
+      "name": "MediBot Assistant Agent",
+      "agent_id": "699960300ab3a50ca2485471",
+      "type": "single",
+      "has_knowledge_base": true,
+      "rag_id": "69996020e12ce168202fd46d",
+      "rag_name": "medidashproducthealthkbuzm7",
+      "model": "gemini-2.5-pro",
+      "provider": "google",
+      "temperature": 0.3
+    }
+  ]
+}

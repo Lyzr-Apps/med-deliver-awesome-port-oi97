@@ -1,0 +1,12 @@
+{
+  "agent_name": "MediBot Assistant Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "has_knowledge_base": true,
+  "schema": {
+    "response": "string - The assistant's response to the user query",
+    "category": "string - Category: product_info, dosage, health_faq, prescription, subscription, general",
+    "suggestions": "array of strings - Follow-up suggestions"
+  }
+}

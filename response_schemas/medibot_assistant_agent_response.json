@@ -1,0 +1,22 @@
+{
+  "agent_name": "MediBot Assistant Agent",
+  "agent_id": "699960300ab3a50ca2485471",
+  "description": "AI-powered customer assistant that answers medicine queries, provides dosage and health information, guides users on prescription uploads, and recommends subscription plans using the product & health knowledge base",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "response": "string",
+    "category": "string",
+    "suggestions": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "response": "The assistant's response to the user query",
+    "category": "Category of the query: product_info, dosage, health_faq, prescription, subscription, general",
+    "suggestions": [
+      "sample string"
+    ]
+  }
+}
